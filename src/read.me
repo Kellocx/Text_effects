@@ -1,0 +1,45 @@
+// FASI PER INIZIALIZZARE, INSTALLARE LIBRERIE E DEPLOYARE UN PROGETTO
+
+
+- creare cartella sul desktop senza spazi e senza numeri
+
+    Aprire il terminale :
+
+    - Installare VITE ( bundler di codice )
+
+        npm create vite@latest nome_cartella
+
+
+- andare nel percorso della cartella del progetto(quella appena creata)
+
+        cd + TAB  -> SCEGLIERE CARTELLA, INVIO
+
+
+- installare con NODE ( NPM ) le librerie che ci interessano
+
+- sistemare i moduli di importazione nel codice javascript  ( import {qualcosa} from...)
+
+- inizializzare il progetto con GIT per pubblicaro su GITHUB
+
+    COMANDI : git init
+              git add .
+              git commit -m "qualcosa del commit"
+
+              ------ crea la tua repo su github -----------
+
+              git remote add origin + path repository         ->
+              git branch -M main                              ->      COPIATELI DA GITHUB DOPO AVER CREATO LA REPO
+              git push -u origin main                         ->     
+
+   
+    SE ABBIAMO MODIFICATO UN FILE POST PRIMO COMMIT E QUINDI DOBBIAMO ESEGUIRE UN ALTRO COMMIT + PUSH,
+    POSSIAMO ANDARE TRAMITE INTERFACCIA DI VSCODE IN RAMI-> SCRIVERE IL COMMENTO DEL COMMIT E DALLA TENDINA DEL BUTTON COMMIT
+    SCEGLIERE "COMMIT AND PUSH" POI DARE OK
+
+
+
+- DEPLOYARE PROGETTO SU VERCEL
+
+    -ANDARE SU VERCEL, IMPORT DEL PROGETTO, VERIFICO CHE IL FRAMEWORK RICONOSCIUTO SIA VITE, E CLICCO DEPLOY.
+    -CONTROLLARE LO STATUS DEL OOG DI BUILD, PER VEDERE SE CI SONO ERRORI 
+    -TORNARE ALLA DASHBOARD DEI PROGETTO, SCEGLIERE IL PROGETTO E CLICCARCI SOPRA
