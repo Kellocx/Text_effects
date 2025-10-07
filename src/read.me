@@ -43,3 +43,70 @@
     -ANDARE SU VERCEL, IMPORT DEL PROGETTO, VERIFICO CHE IL FRAMEWORK RICONOSCIUTO SIA VITE, E CLICCO DEPLOY.
     -CONTROLLARE LO STATUS DEL OOG DI BUILD, PER VEDERE SE CI SONO ERRORI 
     -TORNARE ALLA DASHBOARD DEI PROGETTO, SCEGLIERE IL PROGETTO E CLICCARCI SOPRA
+
+
+    // CONFIGURAZIONE INIZIALE
+
+git config --global user.name            // imposta il nome utente globale
+git config --global user.email           // imposta l email globale
+git config --list                        // mostra la configurazione corrente
+
+
+// CREAZIONE E CLONAZIONE
+
+git init                                                // inizializza progetto
+git clone https://github.com/utente/progetto.git        // clona un repository remoto in locale via https
+git clone git@github.com:utente/progetto.git            // clona un repo remoto in locale con chiave SSH
+
+
+// COMMIT
+
+git commit -m "Messaggio descrittivo"                   // crea un commit con Messaggio
+
+
+// STATO E LOG
+
+git status                                      // mostra lo stato dei file (modificati etc) e il ramo in cui sono posizionato
+git log                                         // mostra la cronologia dei commit
+git log --graph --decorate --all                // mostra una visualizzazione grafica dei rami 
+
+
+
+//AGGIORNAMENTO E SINCRONIZZAZIONE
+
+git pull                                        // recupera e unisce i cambiamenti dal remoto 
+git pull origin main                            // esegue il pull del ramo "main" da remoto
+git push                                        // invia i coomit locali al repo remoto
+git push origin nome_branch                     // invia un ramo specifico
+git push -u origin main                         // imposto il ramo remoto come principale (solo la prima volta)
+
+
+
+// BRANCH E MERGE
+
+git branch                                      // elenco di tutti i rami locali
+git branch nome_branch                          // creo un nuovo ramo
+git checkout nome_branch                        // passa ad un ramo esistente
+git checkout -b nome_branch                     // crea e passa al nuovo ramo
+git merge nome_branch                           // unisce il ramo specificato nel ramo corrente
+git branch -d nome_branch                       // elimina un ramo locale già unito
+git branch -D nome_branch                       // forza l eliminazione del ramo locale
+git push origin --delete nome_branch            // elimina un ramo remoto
+
+
+
+// REPOSITORY REMOTO
+
+git remote add origin https://github.com/utente/progetto.git                // collega il repo locale a uno remoto
+git remote -v                                                               // mostra gli url dei remoti
+git remote remove origin                                                    // rimuove il collegamento remoto
+git remote rename origin upstream                                           // rinomina un remoto
+
+
+// GESTIONE DEI FILE
+
+git add nomefile                // aggiunge un file specifico all area di staging che poi dovrà esser committato
+git add .                       // aggiunge tutte le modifiche all area di staging
+git reset nomefile              // rimuove un file dall area di staging
+git rm nomefile                 // relimina un file dal repo e dal file system
+git mv vecchio_nome nuovo_nome  // rinomina o sposta un file
